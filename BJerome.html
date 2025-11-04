@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Post: State Management in React</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* Dark background */
+            color: #c9d1d9; /* Light text color */
+        }
+        .section-title {
+            color: #58a6ff; /* Accent color for titles */
+            font-weight: 700;
+            text-shadow: 0 0 5px rgba(88, 166, 255, 0.5);
+        }
+        .blog-content h2, .blog-content h3 {
+            color: #58a6ff;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+        .blog-content p {
+            margin-bottom: 1rem;
+            line-height: 1.75;
+        }
+        .blog-content ul {
+            list-style: disc;
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .code-block {
+            background-color: #161b22;
+            border-left: 4px solid #58a6ff;
+            padding: 1rem;
+            overflow-x: auto;
+            border-radius: 0.5rem;
+            font-family: monospace;
+            font-size: 0.875rem;
+            color: #ffffff;
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-[#0d1117]/90 backdrop-blur-sm shadow-xl border-b border-[#30363d]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            
+            <!-- Logo/Name (Functional "Go back to Main Screen" button) -->
+            <a href="Portfolio.html" class="text-2xl font-bold text-[#c9d1d9] hover:text-[#58a6ff] transition duration-300">
+                &larr; Go back to Main Screen
+            </a>
+            
+            <span class="text-sm text-[#8b949e]">The Signal Revolution	</span>
+        </div>
+    </header>
+
+    <!-- Blog Content -->
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <article class="bg-[#161b22] p-6 sm:p-10 rounded-xl shadow-2xl border border-[#30363d]">
+            
+            <h1 class="text-4xl sm:text-5xl font-extrabold text-white mb-4">
+                The Signal Revolution: Why Modern State Management is Simpler
+            </h1>
+            <p class="text-sm text-[#8b949e] mb-8 border-b border-[#30363d] pb-4">
+                Posted on September 20, 2025 by Jerome Pantonial | Category: Frontend, React, Angular
+            </p>
+
+            <div class="blog-content text-lg text-[#c9d1d9]">
+                <p>
+                    For years, state management in frontend frameworks has been dominated by complex patterns like Redux, MobX, or the simple but sometimes restrictive `useState` hook. While these tools solved the problems of their time, the shift toward **Signals**—adopted by frameworks like Angular, Solid, and Preact—represents a significant simplification.
+                </p>
+
+                <h2>What Are Signals?</h2>
+                <p>
+                    A signal is essentially a container for a value that tracks its dependencies. When you change the value in the signal, any component or computed property that reads that signal is automatically and precisely updated. This cuts out much of the complexity associated with manual dependency arrays and unnecessary re-renders.
+                </p>
+
+                <h3 class="mt-8">Signals in Action (A Simplified Vue/Angular Concept)</h3>
+                <p>
+                    Imagine you have a `count` signal. When you update it, only the part of the UI that displays `count()` re-renders.
+                </p>
+
+                <div class="code-block">
+                    // Initialization<br>
+                    const count = signal(0);<br>
+                    <br>
+                    // Computed value<br>
+                    const doubleCount = computed(() => count() * 2);<br>
+                    <br>
+                    // Updating the signal<br>
+                    function increment() {<br>
+                    &nbsp;&nbsp;count.set(count() + 1);<br>
+                    }
+                </div>
+                
+                <h2>The Advantages of Predictable Performance</h2>
+                <p>
+                    The biggest win for developers is performance. Signals enable granular change detection. Instead of re-running the entire component function on every state change, the framework only updates the small piece of the DOM that relies on the changed signal. This leads to blazing fast applications and less time spent debugging performance bottlenecks.
+                </p>
+
+                <p>
+                    If you’re still wrestling with large boilerplate state libraries, it might be time to look into frameworks embracing signals. It simplifies code, improves performance, and ultimately makes the development experience much cleaner.
+                </p>
+                
+            </div>
+
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-16 py-8 border-t border-[#30363d] bg-[#161b22]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-[#8b949e]">
+            <p>&copy; 2025 Jerome Pantonial. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

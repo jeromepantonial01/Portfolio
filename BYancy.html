@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERSONAL BLOG</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Roboto', sans-serif; margin: 0; padding: 0; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #333; transition: background 0.3s; }
+        body.dark { background: linear-gradient(135deg, #2c3e50 0%, #34495e 
+            100%); color: #ecf0f1; }
+       
+               .animated-text {
+            font-size: 2em;
+            font-weight: bold;
+            color: #333;
+            animation: fadeIn 2s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+       
+        header { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); padding: 2rem; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        header div { margin: 0; font-size: 2.5rem; background: linear-gradient(45deg, #ff6b6b, #4ecdc4); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+
+        
+        .hero { background: url('https://via.placeholder.com/1200x400/4ecdc4/fff?text=Featured+Post') no-repeat center/cover; height: 200px; display:center;padding: 2rem;text-align: top; align-items: center;
+        
+        justify-content: center; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        text {
+            text-align: center;
+        }
+
+        }
+        nav { background: rgba(0,0,0,0.2); padding: 1rem; }
+        nav ul { list-style: none; padding: 0; margin: 0; display: flex; justify-content: center; gap: 2rem; }
+        nav a { color: white; text-decoration: none; font-weight: 700; transition: color 0.3s; }
+        nav a:hover { color: #4ecdc4; }
+        .container { display: flex; max-width: 1200px; margin: 0 auto; padding: 1rem; }
+        main { flex: 3; background: rgba(255,255,255,0.9); padding: 2rem; margin-right: 1rem; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        aside { flex: 1; background: rgba(255,255,255,0.8); padding: 1rem; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        img {
+	width: 210px;
+	height: 150px;
+}
+        aside.collapsed { transform: translateX(100%); }
+        .post { margin-bottom: 2rem; padding: 1rem; border-bottom: 1px solid #eee; transition: transform 0.3s; animation: fadeIn 1s ease-in; }
+        .post:hover { transform: scale(1.02); }
+        .post h2 { color: #2c3e50; }
+        .post img { width: 100%; height: auto; border-radius: 8px; margin: 1rem 0; }
+        footer { background: rgba(0,0,0,0.8); color: white; text-align: center; padding: 1rem; }
+        button { background: #4ecdc4; color: white; border: none; padding: 0.5rem 1rem; border-radius: 5px; cursor: pointer; margin: 1rem; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        
+        .header {
+            text-align: center;
+            padding: 30px;
+        }
+        
+        .header h1 {
+            margin: 10px 0 5px;
+            font-size: 2em;
+        }
+        .profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #fff;
+            box-shadow: 0 0 20px rgba(0,0,0,0.4);
+            
+            animation: fadeIn 2s ease-in forwards;
+        }
+        
+        
+        @media (max-width: 768px) { .container { flex-direction: column; } aside { margin-top: 1rem; } .hero { height: 200px; } }
+    </style>
+</head>
+<body>
+    <body>
+        <header>
+            <img src="/received_650405084779852.jpeg"
+            class="profile-pic">
+        </header>
+        
+
+
+
+    </form>
+</body>
+    <header>
+        <div class="animated-text">
+            WELCOME TO MY BLOG
+        </div>
+        <p>
+            Yancyjulls Castillo 
+        </p>
+        
+        <p> 2nd Year BS Info Tech Student </p>
+        <button onclick="toggleDarkMode()">Dark Mode</button>
+    </header>
+    <div class="hero">
+        <h1>About me</h1>
+        
+        <p> I am Yancyjulls Castillo a blogger who loves sharing thoughts on life,and creativity. </p>
+
+
+
+    </div>
+
+
+
+    <div class="container">
+        <main>
+            <article class="post">
+                <h2>Enjoying My Life With Friends/Family</h2>
+                <p></p>
+                <p>I enjoy hanging out with my friends, laughing together, and creating lifelong memories.  My time in college has been incredibly interesting, full of new experiences, teachings, and daily inspirations.  I like the little things in life, like late-night conversations, study sessions that end in laughing, and impromptu excursions.  My family is my biggest source of solace and inspiration because they never fail to remind me of my origins and the things that really count.  When taken as a whole, they add unlimited meaning, brightness, and fullness to my life.</p>
+                <img src="/IMG_20251102_120908.jpg"
+            </article>
+            <article class="post">
+                <h2> Rides With My friends  </h2>
+                <p> <time datetime="2023-09-15"></time></p>
+                <p>Cycling is one of my favorite ways to stay active and enjoying the view. I love going on rides with my friends, where every route turns into a new adventure. Our cycling community makes each ride even better, filled with laughter, encouragement, and shared goals. It’s not just about fitness — it’s about friendship, fun, and the joy of the journey. Every time we hit the road together, I feel free, happy, and truly alive.</p>
+                <img src="/IMG_20251102_123436.jpg"
+            </article>
+        </main>
+        
+    </div>
+    <footer>
+        <p></p>
+    </footer>
+    <script>
+
+        function toggleDarkMode() {
+            document.body.classList.toggle('dark');
+        }
+        function toggleSidebar() {
+            document.getElementById('sidebar').classList.toggle('collapsed');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom CSS for a clean look and smooth transitions */
+        :root {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* Dark background */
+            color: #c9d1d9; /* Light text color */
+        }
+
+        .section-title {
+            color: #58a6ff; /* Accent color for titles */
+            font-weight: 700;
+            text-shadow: 0 0 5px rgba(88, 166, 255, 0.5);
+        }
+
+        .nav-link:hover {
+            color: #ffffff;
+            text-shadow: 0 0 8px #58a6ff;
+        }
+        
+        /* Custom loader for the typing cursor */
+        .cursor {
+            display: inline-block;
+            width: 3px;
+            height: 1.5em; /* Adjust to match text height */
+            background-color: #58a6ff;
+            margin-left: 5px;
+            animation: blink 1s step-end infinite;
+        }
+
+        @keyframes blink {
+            from, to { visibility: hidden; }
+            50% { visibility: visible; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-50 bg-[#0d1117]/90 backdrop-blur-sm shadow-xl border-b border-[#30363d]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo/Name -->
+       
+            
+            <!-- Mobile Menu Button (Optional, keeping it simple responsive for this single file) -->
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- 1. Hero Section (Home) -->
+        <section id="home" class="min-h-screen flex items-center justify-center pt-24 pb-12 text-center">
+            <div class="max-w-4xl">
+                <p class="text-xl sm:text-2xl font-light mb-4">Hello, I'm Jerome Pantonial, a...</p>
+                <h1 class="text-4xl sm:text-6xl lg:text-8xl font-extrabold leading-tight mb-8">
+                    <span id="typing-text"></span><span class="cursor"></span>
+                </h1>
+                <p class="text-md sm:text-lg max-w-2xl mx-auto mb-10 text-[#8b949e]">
+                    I build accessible, high-performance web applications, focusing on clean code and delightful user experiences. Let's create something impactful.
+                </p>
+                <a href="#projects" class="inline-block px-8 py-3 bg-[#58a6ff] text-[#0d1117] font-semibold rounded-full shadow-lg hover:bg-[#79c0ff] transition duration-300 transform hover:scale-105">
+                    View My Work
+                </a>
+            </div>
+        </section>
+
+        <!-- 2. Projects Section -->
+        <section id="projects" class="py-20 border-t border-[#30363d]">
+            <h2 class="section-title text-3xl sm:text-4xl text-center mb-12">Featured Projects</h2>
+            
+            <!-- Container modified to center the single remaining project card -->
+            <div class="max-w-lg mx-auto">
+                
+                <!-- Project Card 2 (The Signal Revolution) -->
+                <div class="bg-[#161b22] p-6 rounded-xl shadow-2xl transition duration-300 transform hover:scale-[1.02] hover:shadow-[0_0_25px_rgba(88,166,255,0.25)] border border-[#30363d]">
+                    <h3 class="text-xl font-bold mb-2 text-white">The Signal Revolution</h3>
+                    <p class="text-sm text-[#8b949e] mb-4">Why Modern State Management is Simpler</p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-xs font-medium bg-[#58a6ff]/20 text-[#58a6ff] px-3 py-1 rounded-full">Node.js</span>
+                        <span class="text-xs font-medium bg-[#58a6ff]/20 text-[#58a6ff] px-3 py-1 rounded-full">Next.js</span>
+                        <span class="text-xs font-medium bg-[#58a6ff]/20 text-[#58a6ff] px-3 py-1 rounded-full">MongoDB</span>
+                    </div>
+                    <a href="BJerome.html" >View Blog</a>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- 3. About Section -->
+        <section id="about" class="py-20 border-t border-[#30363d]">
+            <h2 class="section-title text-3xl sm:text-4xl text-center mb-12">About Me</h2>
+
+            <div class="max-w-3xl mx-auto bg-[#161b22] p-8 rounded-xl shadow-2xl border border-[#30363d] flex flex-col md:flex-row items-center">
+                
+                <!-- Avatar Placeholder -->
+                <div class="w-24 h-24 md:w-32 md:h-32 bg-[#30363d] rounded-full flex items-center justify-center mb-6 md:mb-0 md:mr-8 flex-shrink-0 border-4 border-[#58a6ff]">
+                    <span class="text-5xl text-[#58a6ff]">JP</span>
+                </div>
+
+
+                <div class="text-center md:text-left">
+                    <p class="text-lg font-semibold mb-3 text-white">Jerome Pantonial | Full-Stack Developer</p>
+                    <p class="text-[#8b949e]">
+I have experience building apps and websites. I'm really focused on two things: making the program look nice and easy to use (that's the UI/UX stuff) and making sure the main engine (the back-end) is super strong and reliable.
+
+My main idea is that technology should just work without any problems—you shouldn't even notice it's there. I love helping with open-source projects, I'm always checking out new coding tools, and I enjoy teaching the newer students.
+
+When I need a break from my computer, I usually go hiking or spend time trying to learn a new language.                    </p>
+                    <div class="mt-4 flex flex-wrap justify-center md:justify-start gap-4">
+                        <span class="text-sm text-[#c9d1d9]">Location: Remote (Global)</span>
+                        <span class="text-sm text-[#c9d1d9]">Availability: Open to New Projects</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Removed: 4. Contact Section -->
+
+    </main>
+
+    <!-- Footer -->
+    
+
+    <script>
+        // === JavaScript for Creative Typing Effect ===
+        const textElement = document.getElementById('typing-text');
+        const phrases = [
+            "Full-Stack Developer",
+            "Software Architect",
+            "UX Engineer",
+            "Problem Solver"
+        ];
+        
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        
+        function type() {
+            const currentPhrase = phrases[phraseIndex];
+            
+            if (isDeleting) {
+                // Delete mode
+                charIndex--;
+                textElement.textContent = currentPhrase.substring(0, charIndex);
+            } else {
+                // Typing mode
+                charIndex++;
+                textElement.textContent = currentPhrase.substring(0, charIndex);
+            }
+
+            let typeSpeed = 150;
+
+            if (isDeleting) {
+                typeSpeed /= 2; // Faster deletion
+            }
+
+            // If phrase is fully typed
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                typeSpeed = 2000; // Pause at end of phrase
+                isDeleting = true;
+            } 
+            // If phrase is fully deleted
+            else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                typeSpeed = 500; // Pause before starting next phrase
+            }
+            
+            setTimeout(type, typeSpeed);
+        }
+
+        // Initialize the typing effect on window load
+        window.onload = function() {
+            type();
+            
+            // Note: Contact form submission handler was removed with the section
+        };
+    </script>
+
+</body>
+</html>

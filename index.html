@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolioandblogs</title>
+    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'accent-teal': '#20C997', /* A vibrant but professional teal */
+                        'dark-text': '#2C3E50',   /* Deep charcoal for main text */
+                        'light-bg': '#F8F9FA',    /* Off-white light background */
+                        'secondary-text': '#6C757D', /* Muted gray for roles */
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Ensures body uses the custom font and background color */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F3F4F6; /* Very light subtle gray background */
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center p-4">
+
+    <!-- Header --><header class="text-center mb-12 mt-8">
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-dark-text tracking-tight">
+            Our Innovation Team
+        </h1>
+        <p class="text-xl text-secondary-text mt-2 max-w-xl">
+            Meet the dedicated professionals driving our projects forward.
+        </p>
+    </header>
+
+    <!-- Team Grid Container --><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl w-full">
+
+        <!-- Team Member Cards (9 total) --><!-- 1. Jerome Pantonial: Team Leader --><div class="bg-white rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02] p-6 text-center">
+            <div class="w-28 h-28 mx-auto mb-4 rounded-full overflow-hidden border-4 border-accent-teal shadow-md">
+                <img src="https://scontent-mnl3-3.xx.fbcdn.net/v/t1.15752-9/479992203_956542372898790_5973244412003035239_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeH9ldyOZ20VeT7EfFpD0p2Iy1YCVnL142nLVgJWcvXjaf7w5NgIe3Qxt7yFl5YJ3sw5olq8HhbwHC1xcDFJ11nv&_nc_ohc=pfm4820bg9MQ7kNvwEE3NLS&_nc_oc=AdlFqJ4zA39kdWkEMrlB65gkt__A0sbgPK0pLE2rpTOKjO-lEHmU1X37iwr4tI2tJGBkA-MB-4evjHD2tHWgekD3&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-mnl3-3.xx&oh=03_Q7cD3wFUFb26bBfHNWBlDIcjd10F7JbbGz7OsF8f5rJ3T_VCMw&oe=692FF065" alt="Profile of Jerome Pantonial" class="w-full h-full object-cover">
+            </div>
+            <h2 class="text-xl font-semibold text-dark-text">Jerome Pantonial</h2>
+            <p class="text-sm text-accent-teal font-medium mb-4">Team Leader</p>
+            <a href="PJerome.html" target="_blank" class="inline-block px-5 py-2 text-sm font-semibold text-white bg-accent-teal rounded-full hover:bg-emerald-600 transition duration-300 shadow-lg">
+                View Portfolio
+            </a>
+        </div>
+
+        <!-- 2. Christian Arch Peñalosa: Design Specialist --><div class="bg-white rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02] p-6 text-center">
+            <div class="w-28 h-28 mx-auto mb-4 rounded-full overflow-hidden border-4 border-accent-teal shadow-md">
+                <img src=https://scontent-mnl1-1.xx.fbcdn.net/v/t39.30808-1/470583927_122211721916018937_8177699594144190204_n.jpg?stp=c33.0.526.526a_dst-jpg_s100x100_tt6&_nc_cat=106&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeGxzGliRm-Cjcu-M-LDczKzTlU4tNJfikVOVTi00l-KRc_Frdpln5Ww5-zd4fuxEoCB6Y-yg0tj7FVZocFg8rqQ&_nc_ohc=JVvHECZR6FUQ7kNvwHrpTKc&_nc_oc=AdlxxCj36Lj2w-bY5V-jxtPfacFvuVDBCtpVPHJLr1aD3Fle_GO5fNvk2a1W_9hpMOQR8i13oojNOmDvHe_uoJXq&_nc_zt=24&_nc_ht=scontent-mnl1-1.xx&_nc_gid=r0eL-EXx7TtfZPV8T4jn4Q&oh=00_AfgYIaIOVYoFiezFs6ej-8D3f0rRXFzIGdIbyKjRwLed8w&oe=690E2D4F alt="Profile of Christian Arch Peñalosa" class="w-full h-full object-cover">
+            </div>
+            <h2 class="text-xl font-semibold text-dark-text">Christian Arch Peñalosa</h2>
+            <p class="text-sm text-accent-teal font-medium mb-4">Member</p>
+            <a href="PTaba.html"" target="_blank" class="inline-block px-5 py-2 text-sm font-semibold text-white bg-accent-teal rounded-full hover:bg-emerald-600 transition duration-300 shadow-lg">
+                View Portfolio
+            </a>
+        </div>
+
+        <!-- 3. Leogin Gabas: Front-End Developer --><div class="bg-white rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02] p-6 text-center">
+            <div class="w-28 h-28 mx-auto mb-4 rounded-full overflow-hidden border-4 border-accent-teal shadow-md">
+                <img src=https://scontent-mnl1-1.xx.fbcdn.net/v/t1.15752-9/577167255_1174354447359609_8518124262614914774_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=111&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeGef4HpWohTZdJOJcyCYLjwTrso1NwmQSxOuyjU3CZBLHB9S17MdhtXp5kpOQyi9YZ0j-SwAMwVYppIxInwbsdQ&_nc_ohc=gBeARKGpWsIQ7kNvwGe5zE7&_nc_oc=Adl-_gfMOSY0Tho_zfsdf7BDqWcGbDt_PpqgvyDLvYWDX-YYsf_OuL9Z80VVlI3JfWT4Jbg5Vp_1w9wPeaZZkRiC&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-mnl1-1.xx&oh=03_Q7cD3wGypMjC95eZsPwRR60728AEv9jzSgC78QYwy2zPQp2mEg&oe=692FE5D1 alt="Profile of Leogin Gabas" class="w-full h-full object-cover">
+            </div>
+            <h2 class="text-xl font-semibold text-dark-text">Leogin Gabas</h2>
+            <p class="text-sm text-accent-teal font-medium mb-4">Member</p>
+            <a href="PLeogin.html" target="_blank" class="inline-block px-5 py-2 text-sm font-semibold text-white bg-accent-teal rounded-full hover:bg-emerald-600 transition duration-300 shadow-lg">
+                View Portfolio
+            </a>
+        </div>
+
+        <!-- 4. Roy P. Pernia: Backend Architect --><div class="bg-white rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02] p-6 text-center">
+            <div class="w-28 h-28 mx-auto mb-4 rounded-full overflow-hidden border-4 border-accent-teal shadow-md">
+                <img src=https://scontent-mnl3-3.xx.fbcdn.net/v/t39.30808-1/558859620_1582110139900249_297340179380985539_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=101&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeFDpWSMmEFIBqAyveTDsh7Xu7BeqVd0aE-7sF6pV3RoT35rThten9T2LvkF1J4aqNBBXtzb5_ND3IRboA6Mf6UV&_nc_ohc=l6IzskL34xcQ7kNvwG9L6iP&_nc_oc=Adnj4c6LqBJmFP6me90YRVZlYpI9psslfp8Tt2GnIdG4d7kchLG6u9V8-ykHXijFVzOZn-fLZfiokKgxMpdjBgjd&_nc_zt=24&_nc_ht=scontent-mnl3-3.xx&_nc_gid=4bUNOJ7v11mt_ofN4JSq4Q&oh=00_AfjJxW47-DAKoBhJmefJ6cLVdQxPJ9aWgq3PcZHt0dZ4YA&oe=690E3002 alt="Profile of Roy P. Pernia" class="w-full h-full object-cover">
+            </div>
+            <h2 class="text-xl font-semibold text-dark-text">Roy P. Pernia</h2>
+            <p class="text-sm text-accent-teal font-medium mb-4">Member</p>
+            <a href="PRoy.html" target="_blank" class="inline-block px-5 py-2 text-sm font-semibold text-white bg-accent-teal rounded-full hover:bg-emerald-600 transition duration-300 shadow-lg">
+                View Portfolio
+            </a>
+        </div>
+
+        <!-- 5. Nicholai John Tonil: QA Automation --><div class="bg-white rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02] p-6 text-center">
+            <div class="w-28 h-28 mx-auto mb-4 rounded-full overflow-hidden border-4 border-accent-teal shadow-md">
+                <img src=https://scontent-mnl3-1.xx.fbcdn.net/v/t39.30808-1/571130618_1916165242583575_9050974200102146597_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=103&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeGLR19GkLsYMByEfOaHrOQyCfSAYi7zcJgJ9IBiLvNwmEjnBjipwsn9vHwtmocBB7BIX-d70aMZNCizizZuzYVC&_nc_ohc=ErVs8fs_hVwQ7kNvwG72fys&_nc_oc=AdnOJ-qUI6ZPON8tsefo2xfaTNecuMJGMJ0I4cuqvBTqLDLv8dbUhMJP70X7xwQksooTrBI-GDpa32jCpjkIaxmc&_nc_zt=24&_nc_ht=scontent-mnl3-1.xx&_nc_gid=6GnDHHbca5wQ4OCNV1lQcQ&oh=00_AfgYJZsshYUMR75ihEQLtanflk7SitUn4-EjQazbc0nKZg&oe=690E2E1C alt="Profile of Nicholai John Tonil" class="w-full h-full object-cover">
+            </div>
+            <h2 class="text-xl font-semibold text-dark-text">Nicholai John Tonil</h2>
+            <p class="text-sm text-accent-teal font-medium mb-4">Member</p>
+            <a href="PNiko.html" target="_blank" class="inline-block px-5 py-2 text-sm font-semibold text-white bg-accent-teal rounded-full hover:bg-emerald-600 transition duration-300 shadow-lg">
+                View Portfolio
+            </a>
+        </div>
+
+        <!-- 6. Yancyjulls Pepito Castillo: DevOps Specialist --><div class="bg-white rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02] p-6 text-center">
+            <div class="w-28 h-28 mx-auto mb-4 rounded-full overflow-hidden border-4 border-accent-teal shadow-md">
+                <img src=https://scontent-mnl1-2.xx.fbcdn.net/v/t1.15752-9/575504067_2005107570335741_4304113939675855086_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=105&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeGSALWv1_cY1JLq77SaoxaE6eWHFXxGnx7p5YcVfEafHnbSOKXnnbEPvkAioWnzDITfnRD9RdAGM8f39iDbl5NY&_nc_ohc=Mx7TJKqywL4Q7kNvwH8yvys&_nc_oc=AdmZCazpcAvai3eRXwaazo7ocRVTRjFwyPq0x2W8vgFzvMlPCL3OHOWH4LuOX42ly9wuE4_bzuQeGeu2vtar4Plg&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-mnl1-2.xx&oh=03_Q7cD3wHGaAz0NQjXTDxp95KXd6EY9TYlKjk-KucGfAEntiWA_g&oe=692FC1F8 alt="Profile of Yancyjulls Pepito Castillo" class="w-full h-full object-cover">
+            </div>
+            <h2 class="text-xl font-semibold text-dark-text">Yancyjulls Pepito Castillo</h2>
+            <p class="text-sm text-accent-teal font-medium mb-4">Member</p>
+            <a href="PYancy.html" target="_blank" class="inline-block px-5 py-2 text-sm font-semibold text-white bg-accent-teal rounded-full hover:bg-emerald-600 transition duration-300 shadow-lg">
+                View Portfolio
+            </a>
+        </div>
+
+        <!-- 7. Vincent Jearoge Gallarde: Technical Writer --><div class="bg-white rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02] p-6 text-center">
+            <div class="w-28 h-28 mx-auto mb-4 rounded-full overflow-hidden border-4 border-accent-teal shadow-md">
+                <img src=https://scontent-mnl3-3.xx.fbcdn.net/v/t39.30808-6/502603348_2543097066025408_4628992623400829819_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=f727a1&_nc_eui2=AeHyuWi-QruBdzhVBaaWhU6jvQEaY1oOEu29ARpjWg4S7arYpVX23dbciPPbCYm0dILY3rgeG0qdLw2J2_hteCIr&_nc_ohc=eyOE4qplVdkQ7kNvwEaiUTS&_nc_oc=AdnI0p_pxQM2JqoV5zR3Au3HywyH-FoaOJm45MRu45EzdWVcgjc_bGeRVkIWM83KIP5RCuzSCesP_GJNlGdstjd4&_nc_zt=23&_nc_ht=scontent-mnl3-3.xx&_nc_gid=58SUYIJrYn5_-haL87t7CA&oh=00_Afi_YISRtUZ6VamjQSTm5gpNLx5NEKE_xHNvkHfaBqrN1Q&oe=690E1F2D alt="Profile of Vincent Jearoge Gallarde" class="w-full h-full object-cover">
+            </div>
+            <h2 class="text-xl font-semibold text-dark-text">Vincent Jearoge Gallarde</h2>
+            <p class="text-sm text-accent-teal font-medium mb-4">Member</p>
+            <a href="PVincent.html" target="_blank" class="inline-block px-5 py-2 text-sm font-semibold text-white bg-accent-teal rounded-full hover:bg-emerald-600 transition duration-300 shadow-lg">
+                View Portfolio
+            </a>
+        </div>
+
+        <!-- 8. Darius Casok: Security Analyst --><div class="bg-white rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02] p-6 text-center">
+            <div class="w-28 h-28 mx-auto mb-4 rounded-full overflow-hidden border-4 border-accent-teal shadow-md">
+                <img src=https://scontent-mnl1-1.xx.fbcdn.net/v/t1.15752-9/569939351_756136224110426_3765122078977765620_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=111&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeFlN7uglGxwc-eOocvnumKksgsyi4W3GBSyCzKLhbcYFCNQm7PdyuCUysktzWC_izlRMrZBONRyOj7kU00RgOOl&_nc_ohc=NZgZ_in4JhoQ7kNvwF-IzlC&_nc_oc=AdkX2xiAylq_t6q84I97chxjPiAGh8LteqZANjTTOZj_TLIIKq7Ao1ybVC1nVxf6adoICDPN8ozcGCdq81lQVtO9&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-mnl1-1.xx&oh=03_Q7cD3wEZA7Cx8e7v4ctz5_xJFcsM2YAY7U3ByFJBubvvJM43qQ&oe=692FC3A3 alt="Profile of Darius Casok" class="w-full h-full object-cover">
+            </div>
+            <h2 class="text-xl font-semibold text-dark-text">Darius Casok</h2>
+            <p class="text-sm text-accent-teal font-medium mb-4">Member</p>
+            <a href="PDarius.html" target="_blank" class="inline-block px-5 py-2 text-sm font-semibold text-white bg-accent-teal rounded-full hover:bg-emerald-600 transition duration-300 shadow-lg">
+                View Portfolio
+            </a>
+        </div>
+
+        <!-- 9. Novemjay Gariando Reyes: Data Analyst --><div class="bg-white rounded-xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02] p-6 text-center">
+            <div class="w-28 h-28 mx-auto mb-4 rounded-full overflow-hidden border-4 border-accent-teal shadow-md">
+                <img src=https://scontent-mnl1-1.xx.fbcdn.net/v/t1.15752-9/566707868_1990898915040197_3581899209671362687_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=106&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeEMXyPrULnEOUjMpuBQzTOS8fLBKUE1YDbx8sEpQTVgNsat4RQSD84QFsVCsXJOgeqTJWAfTr50vyMWKFADdZFZ&_nc_ohc=Ayh3Z8HshyIQ7kNvwFQBR6c&_nc_oc=AdnI5du2PnzcOABZk5-h3PK5moYrZvtDbIl-Pi4PIqC4foDfRScBsBq3FYKxqjxQKNSQgTvu2d2FyZQw6x1tfa5x&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-mnl1-1.xx&oh=03_Q7cD3wFB7UHLC7-Obc5d447E9cSORAOydYrekxlow_gz6DuHlw&oe=692FEB75 alt="Profile of Novemjay Gariando Reyes" class="w-full h-full object-cover">
+            </div>
+            <h2 class="text-xl font-semibold text-dark-text">Novemjay Gariando Reyes</h2>
+            <p class="text-sm text-accent-teal font-medium mb-4">Member</p>
+            <a href="jeromeee.html" target="_blank" class="inline-block px-5 py-2 text-sm font-semibold text-white bg-accent-teal rounded-full hover:bg-emerald-600 transition duration-300 shadow-lg">
+                View Portfolio
+            </a>
+        </div>
+    </div>
+</body>
+</html>
